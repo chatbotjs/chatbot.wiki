@@ -1,0 +1,21 @@
+==Installation notes==
+;Commands are for the Windows Powershell, launched from the working folder
+===node-opus===
+;Requires
+* Windows build tools (required by node-gyp, a tool integral to installation)
+** Install Python 2.7.* (Download link: https://www.python.org/downloads/)
+** To finish, use command:
+*** npm --add-python-to-path='true' --debug install --global windows-build-tools
+** (Reference: https://github.com/felixrieseberg/windows-build-tools)
+
+* If any of the following is missing, install:
+
+** cl.exe, which should be found at: C:\Program Files (x86)\Microsoft Visual Studio ___\VC\bin. If missing, consult below:
+***If Visual Studio is entirely missing, download and install Visual Studio Community, making sure that C++ will be installed
+***If Visual Studio is partly present, go to: Windows control panel -> Uninstall -> select Visual Studio Community -> select "Modify" -> select "Programming languages" -> select C++ --> (re)Install. 
+***(Reference: https://stackoverflow.com/questions/31953769/visual-studio-doesnt-have-cl-exe)
+
+** Windows SDK 8.1. (Download link: https://developer.microsoft.com/en-us/windows/downloads/windows-8-1-sdk)
+
+;To install node-opus, enter command:
+*npm install node-opus --save
