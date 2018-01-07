@@ -2,7 +2,7 @@
 ;Commands are for the Windows Powershell, launched from the working folder
 ===node-opus===
 ;Requires
-* Windows build tools (required by node-gyp, a tool integral to installation)
+* Windows build tools (required by node-gyp, a tool integral to node-opus installation)
 ** Install Python 2.7.* (Download link: https://www.python.org/downloads/)
 ** To finish, use command:
 *** npm --add-python-to-path='true' --debug install --global windows-build-tools
