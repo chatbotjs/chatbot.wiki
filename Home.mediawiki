@@ -10,7 +10,7 @@
 
 * If any of the following is missing, install:
 
-** cl.exe, which should be found at: C:\Program Files (x86)\Microsoft Visual Studio ___\VC\bin. If missing, consult below:
+** cl.exe, which should be found at: "C:\Program Files (x86)\Microsoft Visual Studio ___\VC\bin\". If missing, consult below:
 ***If Visual Studio is entirely missing, download and install Visual Studio Community, making sure that C++ will be installed
 ***If Visual Studio is partly present, go to: Windows control panel -> Uninstall -> select Visual Studio Community -> select "Modify" -> select "Programming languages" -> select C++ --> (re)Install. 
 ***(Reference: https://stackoverflow.com/questions/31953769/visual-studio-doesnt-have-cl-exe)
